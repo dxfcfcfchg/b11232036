@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>AI 輔助自行車車架輕量化設計</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; margin: 0; }
+        header { background: #2c3e50; color: white; padding: 2rem; text-align: center; }
+        .container { width: 80%; margin: auto; overflow: hidden; padding: 20px; }
+        section { padding: 40px 0; border-bottom: 1px solid #eee; }
+        h2 { color: #2980b9; }
+        .stats-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        .stats-table th, .stats-table td { border: 1px solid #ddd; padding: 12px; text-align: center; }
+        .stats-table th { background-color: #f4f4f4; }
+        .highlight { color: #e74c3c; font-weight: bold; }
+        footer { background: #333; color: white; text-align: center; padding: 1rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>應用 Generative AI 輔助 Fusion 360 之輕量化車架設計</h1>
+        <p>2026 前端機械工程專題展示</p>
+    </header>
+
+    <div class="container">
+        <section id="abstract">
+            <h2>專題摘要</h2>
+            <p>本研究旨在利用 AI 生成式設計技術，挑戰傳統車架設計極限。透過多重負載模擬，成功將車架重量減輕了 <span class="highlight">36.2%</span>，並大幅提升了結構安全係數。</p>
+        </section>
+
+        <section id="method">
+            <h2>研究流程</h2>
+            <ul>
+                <li><strong>幾何定義：</strong> 設定保固幾何（Preserve）與障礙幾何（Obstacle）。</li>
+                <li><strong>負載模擬：</strong> 模擬站姿抽車、垂直衝擊等 Load Cases。</li>
+                <li><strong>AI 疊代：</strong> 透過雲端引擎生成仿生優化結構。</li>
+            </ul>
+        </section>
+
+        <section id="results">
+            <h2>性能對比</h2>
+            <table class="stats-table">
+                <tr><th>指標</th><th>傳統設計 (Al 6061)</th><th>AI 優化 (Ti-6Al-4V)</th><th>改善幅度</th></tr>
+                <tr><td>總重量</td><td>1.85 kg</td><td>1.18 kg</td><td class="highlight">-36.2%</td></tr>
+                <tr><td>最大應力</td><td>280 MPa</td><td>195 MPa</td><td>-30.3%</td></tr>
+                <tr><td>安全係數</td><td>1.3</td><td>2.4</td><td class="highlight">+84.6%</td></tr>
+            </table>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 自行車科技研發小組 | 使用 Fusion 360 與 Generative AI 技術</p>
+    </footer>
+</body>
+</html>
